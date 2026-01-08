@@ -73,6 +73,6 @@ Analogia:
 - WSDL pode ser acessado em http://localhost:8080/services/countries.wsdl
 - tem um exeplo de requisição no arquivo request.xml que pode ser usado com curl da seguinte forma:
 ```bash
-curl --header "Content-Type: text/xml" -d @request.xml http://localhost:8080/services | xmllint --format
+curl --header "Content-Type: text/xml" -d @request.xml http://localhost:8080/services 2>/dev/null | xmllint --format -
 ```
 
